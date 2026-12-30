@@ -1,0 +1,4 @@
+*
+!.gitignore
+!sops/
+!sops/.gitignore

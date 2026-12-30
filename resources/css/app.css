@@ -1,0 +1,127 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../vendor/livewire/livewire/src/Features/SupportPagination/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+.rich-text-editor .ql-toolbar.ql-snow {
+    border: 0;
+    border-bottom: 1px solid #e2e8f0;
+    background: #f8fafc;
+    padding: 0.5rem 0.6rem;
+}
+
+.rich-text-editor .ql-container.ql-snow {
+    border: 0;
+    font-family: inherit;
+    font-size: 0.875rem;
+}
+
+.rich-text-editor .ql-editor {
+    min-height: 12rem;
+    line-height: 1.65;
+    color: #1e293b;
+}
+
+.rich-text-editor .ql-editor.ql-blank::before {
+    color: #94a3b8;
+    font-style: normal;
+}
+
+.sop-content {
+    color: #1e293b;
+    font-size: 0.925rem;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+.sop-content > * + * {
+    margin-top: 0.75rem;
+}
+
+.sop-content h1 {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.sop-content h2 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.sop-content h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #0f172a;
+}
+
+.sop-content ul {
+    list-style: disc;
+    padding-left: 1.4rem;
+}
+
+.sop-content ol {
+    list-style: decimal;
+    padding-left: 1.4rem;
+}
+
+.sop-content a {
+    color: #1d4ed8;
+    text-decoration: underline;
+}
+
+.sop-content blockquote {
+    border-left: 3px solid #93c5fd;
+    padding: 0.25rem 0.85rem;
+    color: #475569;
+    background: #f8fafc;
+}
+
+.sop-content table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.875rem;
+}
+
+.sop-content th,
+.sop-content td {
+    border: 1px solid #cbd5e1;
+    padding: 0.4rem 0.6rem;
+    text-align: left;
+    vertical-align: top;
+}
+
+.sop-content th {
+    background: #f1f5f9;
+    font-weight: 600;
+}
+
+.sop-content pre {
+    background: #0f172a;
+    color: #e2e8f0;
+    padding: 0.75rem;
+    border-radius: 0.5rem;
+    overflow-x: auto;
+    font-size: 0.8rem;
+}
+
+.sop-content code {
+    background: #f1f5f9;
+    padding: 0.1rem 0.3rem;
+    border-radius: 0.25rem;
+    font-size: 0.85em;
+}
+
+.sop-content pre code {
+    background: transparent;
+    padding: 0;
+}
